@@ -102,6 +102,29 @@ def generate(n: int, rng: np.random.Generator, regime: str = "iid",
                 net=net, N=N, tau=tau, regime=regime)
 
 
+def possibilistic_interval(X: np.ndarray, k: float = 1.0):
+    """Jah-style credal interval [Necessity, Possibility] for Pc.
+
+    The observed log10 Pc is noisy with sd sigma = 0.55 - 0.4*cov_quality
+    dex (the generator's observation model). The interval widens the point
+    estimate by k*sigma dex on each side: Possibility is the upper end
+    (collision not ruled out above it), Necessity the lower end (collision
+    risk the evidence cannot go below). Possibility/Necessity bound any
+    consistent probability, per Jah: "Possibility and Necessity are the
+    bounds of consistent probability."
+
+    This is a simulation analogue of Jah's ESPF interval, not his filter:
+    width comes from the known observation-noise model, not from a
+    possibilistic state estimate. k=1 is fixed a priori, not tuned on test.
+    """
+    log10_pc_obs = X[:, 0]
+    cov_q = X[:, 7]
+    sigma = 0.55 - 0.4 * cov_q
+    necessity = 10.0 ** (log10_pc_obs - k * sigma)
+    possibility = np.minimum(10.0 ** (log10_pc_obs + k * sigma), 1.0)
+    return necessity, possibility
+
+
 def analytic_ext_estimate(X: np.ndarray) -> np.ndarray:
     """Classical analytic externality estimate from reported N and tau only.
 

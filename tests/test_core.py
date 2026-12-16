@@ -3,7 +3,8 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
-from src.data import generate, analytic_ext_estimate, FEATURES
+from src.data import (generate, analytic_ext_estimate, possibilistic_interval,
+                      FEATURES)
 from src.models import LogisticRegressionGD, MLP, HistGBM
 from src.metrics import auc, policy_metrics, SplitConformal
 
@@ -27,6 +28,19 @@ def test_analytic_estimate_monotone_in_N_tau():
     X[:, 1] = [3.0, 4.0]; X[:, 2] = [-1.0, 0.0]
     est = analytic_ext_estimate(X)
     assert est[1] > est[0] > 0
+
+
+def test_possibilistic_interval_bounds_point_pc():
+    d = generate(4000, np.random.default_rng(11), "iid")
+    nec, pos = possibilistic_interval(d["X"], k=1.0)
+    pc_obs = 10.0 ** d["X"][:, 0]
+    assert np.all(nec <= pc_obs) and np.all(pos >= pc_obs)
+    assert np.all(pos <= 1.0) and np.all(nec > 0)
+    # Wider interval where covariance quality is lower.
+    width = np.log10(pos / nec)
+    low_q = d["X"][:, 7] < 0.3
+    high_q = d["X"][:, 7] > 0.8
+    assert width[low_q].mean() > width[high_q].mean()
 
 
 def test_models_learn_signal():

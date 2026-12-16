@@ -12,7 +12,7 @@ Every model is implemented **from scratch in NumPy**. No sklearn. No PyTorch. No
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)](#-quickstart)
 [![NumPy only](https://img.shields.io/badge/models-from%20scratch%20in%20NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](#-whats-inside)
-[![Tests](https://img.shields.io/badge/tests-10%2F10-brightgreen?style=flat-square)](#-quickstart)
+[![Tests](https://img.shields.io/badge/tests-11%2F11-brightgreen?style=flat-square)](#-quickstart)
 [![Seeds](https://img.shields.io/badge/evaluation-3%20seeds%20%C2%B7%2030k%20alerts%2Fregime-0a84ff?style=flat-square)](#-headline-results)
 [![Simulation](https://img.shields.io/badge/data-simulation%20only-f5c451?style=flat-square)](#-honest-limits)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)](LICENSE)
@@ -90,7 +90,9 @@ Mean ± sd over 3 seeds. Full tables, regret, calibration and sensitivity in [**
 |---|---:|---:|---:|---:|
 | Fixed `Pc > 1e-6` (operator-style) | 0.878 | 1.329 | 2.530 | 11.308 |
 | Fixed `Pc > 1e-4` | 1.023 | 1.179 | 1.572 | 4.524 |
-| Analytic externality rule | 0.829 | 1.041 | 1.520 | 3.198 |
+| Analytic externality rule (point Pc) | 0.829 | 1.041 | 1.520 | 3.198 |
+| Joint: Possibility > ext (Jah upper end) | 0.830 | 1.062 | 1.569 | 3.957 |
+| Joint: Necessity > ext (Jah lower end) | 0.849 | 1.067 | 1.601 | 2.747 |
 | Logistic regression | 0.819 | 1.016 | 1.460 | 3.366 |
 | MLP classifier | 0.820 | 1.002 | 1.421 | 2.622 |
 | **MLP calibrated + CRC veto** | 0.822 | 1.006 | **1.420** | **2.470 ± 0.116** |
@@ -129,7 +131,17 @@ Including the negative results — they are reported, not hidden.
 4. **GBM wins in-distribution and collapses out of it** (regret vs oracle 0.013 → 2.53);
    the MLP generalizes (0.014 → 0.59, and 0.437 with the CRC veto). Tree extrapolation
    beyond the training density/τ range is the failure mode.
-5. **Magnitude regression ≈ sign classification in-distribution, worse under shift.**
+5. **The joint Jah interval test: upper end harms, lower end earns clearance.**
+   Comparing the externality against the *Possibility* (upper) end of Jah's
+   [Necessity, Possibility] interval instead of point Pc makes OOD-both risk
+   **worse** (3.957 vs 3.198, +24%) — it licenses marginal maneuvers exactly
+   where the externality is largest. Comparing against *Necessity* (lower end:
+   maneuver only if even the evidence floor exceeds the externality) cuts
+   OOD-both risk to **2.747** (−14% vs point Pc) at a small IID cost
+   (0.849 vs 0.829). Gating the MLP+CRC veto with either end does not beat the
+   veto alone beyond noise (2.463 / 2.485 vs 2.470), though the Necessity gate
+   cuts the OOD harmful rate 36.7% → 29.1%.
+6. **Magnitude regression ≈ sign classification in-distribution, worse under shift.**
    Predicting `asinh(net)` matches the classifier IID (risk 0.818) but degrades more OOD
    (3.03) — magnitude errors compound when the environment moves.
 
@@ -164,7 +176,7 @@ git clone https://github.com/dolanexeee/maneuver-externality-ml.git
 cd maneuver-externality-ml
 
 pip install -r requirements.txt    # numpy + matplotlib only — that's the whole stack
-python3 tests/test_core.py         # 10 tests, no pytest required
+python3 tests/test_core.py         # 11 tests, no pytest required
 python3 run_experiment.py --quick  # ~20 s smoke run, 1 seed
 python3 run_experiment.py          # full 3-seed run, ~4 min, regenerates results + figures
 ```
@@ -196,7 +208,7 @@ maneuver-externality-ml/
 │   ├── paper.md         # short paper (5 pp.): externality model + ML policy
 │   ├── build_pdf.py     # markdown -> PDF (pip install reportlab)
 │   └── README.md        # paper summary + build instructions
-├── tests/test_core.py   # 10 tests
+├── tests/test_core.py   # 11 tests
 ├── run_experiment.py    # the full protocol, end to end
 ├── RESULTS.md           # every measured table
 ├── MODEL_CARD.md        # intended use, limits, honest failure modes

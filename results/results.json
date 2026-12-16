@@ -26,7 +26,7 @@
     ],
     "quick": false
   },
-  "runtime_s": 226.6,
+  "runtime_s": 231.7,
   "aggregate": {
     "iid": {
       "conformal_marginal_mlp_cal": {
@@ -390,6 +390,84 @@
             "sd": 0.014220651834784055
           }
         },
+        "joint_necessity": {
+          "harmful_maneuvers": {
+            "mean": 441.0,
+            "sd": 23.03620339089466
+          },
+          "maneuvers": {
+            "mean": 12060.0,
+            "sd": 62.99735444180705
+          },
+          "missed_beneficial": {
+            "mean": 2958.6666666666665,
+            "sd": 37.80946383586463
+          },
+          "oracle_risk": {
+            "mean": 0.8058734500024349,
+            "sd": 0.013280836160203723
+          },
+          "regret": {
+            "mean": 0.043023718779854225,
+            "sd": 0.0014426081129674656
+          },
+          "system_risk": {
+            "mean": 0.8488971687822892,
+            "sd": 0.014213687481793925
+          }
+        },
+        "joint_possibility": {
+          "harmful_maneuvers": {
+            "mean": 2189.6666666666665,
+            "sd": 44.04795366668266
+          },
+          "maneuvers": {
+            "mean": 16039.666666666666,
+            "sd": 52.37259673616431
+          },
+          "missed_beneficial": {
+            "mean": 727.6666666666666,
+            "sd": 13.123346456686352
+          },
+          "oracle_risk": {
+            "mean": 0.8058734500024349,
+            "sd": 0.013280836160203723
+          },
+          "regret": {
+            "mean": 0.02459785254401951,
+            "sd": 0.0006809828970140435
+          },
+          "system_risk": {
+            "mean": 0.8304713025464544,
+            "sd": 0.01373474214270442
+          }
+        },
+        "joint_possibility_k2": {
+          "harmful_maneuvers": {
+            "mean": 3733.6666666666665,
+            "sd": 11.08552609887726
+          },
+          "maneuvers": {
+            "mean": 18032.0,
+            "sd": 32.16623488483952
+          },
+          "missed_beneficial": {
+            "mean": 279.3333333333333,
+            "sd": 12.684198393626966
+          },
+          "oracle_risk": {
+            "mean": 0.8058734500024349,
+            "sd": 0.013280836160203723
+          },
+          "regret": {
+            "mean": 0.03609664069349028,
+            "sd": 0.0010010197037598268
+          },
+          "system_risk": {
+            "mean": 0.8419700906959253,
+            "sd": 0.013778323888249604
+          }
+        },
         "logistic": {
           "harmful_maneuvers": {
             "mean": 1018.0,
@@ -466,6 +544,58 @@
           "system_risk": {
             "mean": 0.8201538032952689,
             "sd": 0.014372188018352336
+          }
+        },
+        "mlp_crc_and_necessity": {
+          "harmful_maneuvers": {
+            "mean": 298.0,
+            "sd": 9.41629792788369
+          },
+          "maneuvers": {
+            "mean": 11798.0,
+            "sd": 25.152865973217974
+          },
+          "missed_beneficial": {
+            "mean": 3077.6666666666665,
+            "sd": 47.81445620544295
+          },
+          "oracle_risk": {
+            "mean": 0.8058734500024349,
+            "sd": 0.013280836160203723
+          },
+          "regret": {
+            "mean": 0.04343743584704233,
+            "sd": 0.0018503941892968462
+          },
+          "system_risk": {
+            "mean": 0.8493108858494773,
+            "sd": 0.014478252872758302
+          }
+        },
+        "mlp_crc_and_possibility": {
+          "harmful_maneuvers": {
+            "mean": 679.3333333333334,
+            "sd": 30.825674724525044
+          },
+          "maneuvers": {
+            "mean": 13715.0,
+            "sd": 35.33647784749729
+          },
+          "missed_beneficial": {
+            "mean": 1542.0,
+            "sd": 44.090815370097204
+          },
+          "oracle_risk": {
+            "mean": 0.8058734500024349,
+            "sd": 0.013280836160203723
+          },
+          "regret": {
+            "mean": 0.01710645580391305,
+            "sd": 0.00030482983261875325
+          },
+          "system_risk": {
+            "mean": 0.8229799058063479,
+            "sd": 0.013513302943184922
           }
         },
         "mlp_crc_veto": {
@@ -1328,6 +1458,84 @@
             "sd": 0.14444050953783788
           }
         },
+        "joint_necessity": {
+          "harmful_maneuvers": {
+            "mean": 740.3333333333334,
+            "sd": 50.76963221804503
+          },
+          "maneuvers": {
+            "mean": 2063.3333333333335,
+            "sd": 75.11916459126053
+          },
+          "missed_beneficial": {
+            "mean": 1641.6666666666667,
+            "sd": 4.988876515698588
+          },
+          "oracle_risk": {
+            "mean": 2.032125202966006,
+            "sd": 0.020915265361026485
+          },
+          "regret": {
+            "mean": 0.714602198786945,
+            "sd": 0.044499344022625516
+          },
+          "system_risk": {
+            "mean": 2.7467274017529513,
+            "sd": 0.06538984669156615
+          }
+        },
+        "joint_possibility": {
+          "harmful_maneuvers": {
+            "mean": 3055.0,
+            "sd": 65.48791237065561
+          },
+          "maneuvers": {
+            "mean": 5566.0,
+            "sd": 95.41837698612709
+          },
+          "missed_beneficial": {
+            "mean": 453.6666666666667,
+            "sd": 13.888444437333106
+          },
+          "oracle_risk": {
+            "mean": 2.032125202966006,
+            "sd": 0.020915265361026485
+          },
+          "regret": {
+            "mean": 1.9251578932902238,
+            "sd": 0.05573447107808429
+          },
+          "system_risk": {
+            "mean": 3.9572830962562304,
+            "sd": 0.07255511295301506
+          }
+        },
+        "joint_possibility_k2": {
+          "harmful_maneuvers": {
+            "mean": 4733.333333333333,
+            "sd": 64.50495243691672
+          },
+          "maneuvers": {
+            "mean": 7520.0,
+            "sd": 92.52387079379389
+          },
+          "missed_beneficial": {
+            "mean": 178.0,
+            "sd": 12.96148139681572
+          },
+          "oracle_risk": {
+            "mean": 2.032125202966006,
+            "sd": 0.020915265361026485
+          },
+          "regret": {
+            "mean": 2.9256018392696634,
+            "sd": 0.07307432694221244
+          },
+          "system_risk": {
+            "mean": 4.95772704223567,
+            "sd": 0.09359532578717171
+          }
+        },
         "logistic": {
           "harmful_maneuvers": {
             "mean": 3162.0,
@@ -1404,6 +1612,58 @@
           "system_risk": {
             "mean": 2.6054824441501134,
             "sd": 0.11130836345539633
+          }
+        },
+        "mlp_crc_and_necessity": {
+          "harmful_maneuvers": {
+            "mean": 529.3333333333334,
+            "sd": 75.46448760104907
+          },
+          "maneuvers": {
+            "mean": 1818.3333333333333,
+            "sd": 114.43872693377108
+          },
+          "missed_beneficial": {
+            "mean": 1675.6666666666667,
+            "sd": 19.70335560817553
+          },
+          "oracle_risk": {
+            "mean": 2.032125202966006,
+            "sd": 0.020915265361026485
+          },
+          "regret": {
+            "mean": 0.45332086019691414,
+            "sd": 0.0630498848607825
+          },
+          "system_risk": {
+            "mean": 2.4854460631629203,
+            "sd": 0.0823549851305378
+          }
+        },
+        "mlp_crc_and_possibility": {
+          "harmful_maneuvers": {
+            "mean": 1200.6666666666667,
+            "sd": 218.33969456382002
+          },
+          "maneuvers": {
+            "mean": 3440.3333333333335,
+            "sd": 313.79009261323444
+          },
+          "missed_beneficial": {
+            "mean": 725.0,
+            "sd": 76.22772898799141
+          },
+          "oracle_risk": {
+            "mean": 2.032125202966006,
+            "sd": 0.020915265361026485
+          },
+          "regret": {
+            "mean": 0.4312922777754804,
+            "sd": 0.09166785406626629
+          },
+          "system_risk": {
+            "mean": 2.463417480741487,
+            "sd": 0.1113129243737885
           }
         },
         "mlp_crc_veto": {
@@ -2134,6 +2394,84 @@
             "sd": 0.012446684744978792
           }
         },
+        "joint_necessity": {
+          "harmful_maneuvers": {
+            "mean": 466.3333333333333,
+            "sd": 11.08552609887726
+          },
+          "maneuvers": {
+            "mean": 9192.333333333334,
+            "sd": 54.44467120134185
+          },
+          "missed_beneficial": {
+            "mean": 3003.6666666666665,
+            "sd": 17.55625877635159
+          },
+          "oracle_risk": {
+            "mean": 0.9533461228677567,
+            "sd": 0.005096500770553314
+          },
+          "regret": {
+            "mean": 0.11338810642598825,
+            "sd": 0.006540681418214391
+          },
+          "system_risk": {
+            "mean": 1.066734229293745,
+            "sd": 0.01159203166140358
+          }
+        },
+        "joint_possibility": {
+          "harmful_maneuvers": {
+            "mean": 2203.0,
+            "sd": 13.9522996909709
+          },
+          "maneuvers": {
+            "mean": 13138.333333333334,
+            "sd": 52.130178932702265
+          },
+          "missed_beneficial": {
+            "mean": 794.3333333333334,
+            "sd": 6.128258770283412
+          },
+          "oracle_risk": {
+            "mean": 0.9533461228677567,
+            "sd": 0.005096500770553314
+          },
+          "regret": {
+            "mean": 0.109071949677635,
+            "sd": 0.008272685866461113
+          },
+          "system_risk": {
+            "mean": 1.0624180725453918,
+            "sd": 0.013094892363036787
+          }
+        },
+        "joint_possibility_k2": {
+          "harmful_maneuvers": {
+            "mean": 3702.6666666666665,
+            "sd": 13.572848714334887
+          },
+          "maneuvers": {
+            "mean": 15122.0,
+            "sd": 68.27884006044626
+          },
+          "missed_beneficial": {
+            "mean": 310.3333333333333,
+            "sd": 9.977753031397176
+          },
+          "oracle_risk": {
+            "mean": 0.9533461228677567,
+            "sd": 0.005096500770553314
+          },
+          "regret": {
+            "mean": 0.15343237044218935,
+            "sd": 0.010366636651764188
+          },
+          "system_risk": {
+            "mean": 1.106778493309946,
+            "sd": 0.014690209590822546
+          }
+        },
         "logistic": {
           "harmful_maneuvers": {
             "mean": 1305.0,
@@ -2210,6 +2548,58 @@
           "system_risk": {
             "mean": 1.0014196737420036,
             "sd": 0.007830894152529681
+          }
+        },
+        "mlp_crc_and_necessity": {
+          "harmful_maneuvers": {
+            "mean": 316.3333333333333,
+            "sd": 14.055445761538676
+          },
+          "maneuvers": {
+            "mean": 8907.333333333334,
+            "sd": 99.94109376138638
+          },
+          "missed_beneficial": {
+            "mean": 3138.6666666666665,
+            "sd": 29.914693528246097
+          },
+          "oracle_risk": {
+            "mean": 0.9533461228677567,
+            "sd": 0.005096500770553314
+          },
+          "regret": {
+            "mean": 0.10298693976488309,
+            "sd": 0.005794586788964831
+          },
+          "system_risk": {
+            "mean": 1.0563330626326397,
+            "sd": 0.010558850053683533
+          }
+        },
+        "mlp_crc_and_possibility": {
+          "harmful_maneuvers": {
+            "mean": 721.6666666666666,
+            "sd": 112.28040296012875
+          },
+          "maneuvers": {
+            "mean": 10863.333333333334,
+            "sd": 325.53170181856154
+          },
+          "missed_beneficial": {
+            "mean": 1588.0,
+            "sd": 157.8944795319541
+          },
+          "oracle_risk": {
+            "mean": 0.9533461228677567,
+            "sd": 0.005096500770553314
+          },
+          "regret": {
+            "mean": 0.05448172451928568,
+            "sd": 0.0017728990419130224
+          },
+          "system_risk": {
+            "mean": 1.0078278473870423,
+            "sd": 0.006840087916164434
           }
         },
         "mlp_crc_veto": {
@@ -2684,6 +3074,84 @@
             "sd": 0.024459277735800873
           }
         },
+        "joint_necessity": {
+          "harmful_maneuvers": {
+            "mean": 448.6666666666667,
+            "sd": 14.65908895153068
+          },
+          "maneuvers": {
+            "mean": 4591.0,
+            "sd": 57.72925312756667
+          },
+          "missed_beneficial": {
+            "mean": 3115.3333333333335,
+            "sd": 48.74650984657489
+          },
+          "oracle_risk": {
+            "mean": 1.297315733721029,
+            "sd": 0.012175663167520645
+          },
+          "regret": {
+            "mean": 0.3032830792439476,
+            "sd": 0.00818898236969528
+          },
+          "system_risk": {
+            "mean": 1.6005988129649769,
+            "sd": 0.019163271399390926
+          }
+        },
+        "joint_possibility": {
+          "harmful_maneuvers": {
+            "mean": 2101.6666666666665,
+            "sd": 6.548960901462833
+          },
+          "maneuvers": {
+            "mean": 8453.0,
+            "sd": 35.05234181430203
+          },
+          "missed_beneficial": {
+            "mean": 906.3333333333334,
+            "sd": 13.02134998974974
+          },
+          "oracle_risk": {
+            "mean": 1.297315733721029,
+            "sd": 0.012175663167520645
+          },
+          "regret": {
+            "mean": 0.27195939522741114,
+            "sd": 0.01091048780337772
+          },
+          "system_risk": {
+            "mean": 1.5692751289484403,
+            "sd": 0.022181078507758866
+          }
+        },
+        "joint_possibility_k2": {
+          "harmful_maneuvers": {
+            "mean": 3580.6666666666665,
+            "sd": 33.87558937576667
+          },
+          "maneuvers": {
+            "mean": 10455.0,
+            "sd": 33.1762967593833
+          },
+          "missed_beneficial": {
+            "mean": 383.3333333333333,
+            "sd": 11.469767022723502
+          },
+          "oracle_risk": {
+            "mean": 1.297315733721029,
+            "sd": 0.012175663167520645
+          },
+          "regret": {
+            "mean": 0.4074701951020035,
+            "sd": 0.01573148135352036
+          },
+          "system_risk": {
+            "mean": 1.7047859288230327,
+            "sd": 0.027893582547397617
+          }
+        },
         "logistic": {
           "harmful_maneuvers": {
             "mean": 1771.6666666666667,
@@ -2760,6 +3228,58 @@
           "system_risk": {
             "mean": 1.4212643294497045,
             "sd": 0.014314752361354554
+          }
+        },
+        "mlp_crc_and_necessity": {
+          "harmful_maneuvers": {
+            "mean": 318.6666666666667,
+            "sd": 5.90668171555645
+          },
+          "maneuvers": {
+            "mean": 4380.666666666667,
+            "sd": 40.87650778734515
+          },
+          "missed_beneficial": {
+            "mean": 3195.6666666666665,
+            "sd": 38.42163742245016
+          },
+          "oracle_risk": {
+            "mean": 1.297315733721029,
+            "sd": 0.012175663167520645
+          },
+          "regret": {
+            "mean": 0.279716755892132,
+            "sd": 0.004702742486891185
+          },
+          "system_risk": {
+            "mean": 1.577032489613161,
+            "sd": 0.009212760106007412
+          }
+        },
+        "mlp_crc_and_possibility": {
+          "harmful_maneuvers": {
+            "mean": 881.0,
+            "sd": 60.404194114868105
+          },
+          "maneuvers": {
+            "mean": 6736.333333333333,
+            "sd": 139.68138347284827
+          },
+          "missed_beneficial": {
+            "mean": 1402.3333333333333,
+            "sd": 49.27699485786671
+          },
+          "oracle_risk": {
+            "mean": 1.297315733721029,
+            "sd": 0.012175663167520645
+          },
+          "regret": {
+            "mean": 0.12847039353618475,
+            "sd": 0.002910308627401113
+          },
+          "system_risk": {
+            "mean": 1.4257861272572139,
+            "sd": 0.013404538559395867
           }
         },
         "mlp_crc_veto": {
@@ -3234,6 +3754,84 @@
             "sd": 0.016054301701155897
           }
         },
+        "joint_necessity": {
+          "harmful_maneuvers": {
+            "mean": 174.33333333333334,
+            "sd": 12.684198393626966
+          },
+          "maneuvers": {
+            "mean": 12214.333333333334,
+            "sd": 45.5509482765056
+          },
+          "missed_beneficial": {
+            "mean": 4125.333333333333,
+            "sd": 13.07244770075172
+          },
+          "oracle_risk": {
+            "mean": 0.784066286195625,
+            "sd": 0.01606381749837378
+          },
+          "regret": {
+            "mean": 0.0480625726575857,
+            "sd": 0.0004845568442814003
+          },
+          "system_risk": {
+            "mean": 0.8321288588532106,
+            "sd": 0.016365556995856786
+          }
+        },
+        "joint_possibility": {
+          "harmful_maneuvers": {
+            "mean": 1337.3333333333333,
+            "sd": 15.542057635833023
+          },
+          "maneuvers": {
+            "mean": 16189.666666666666,
+            "sd": 59.4100627466051
+          },
+          "missed_beneficial": {
+            "mean": 1313.0,
+            "sd": 23.84673283002656
+          },
+          "oracle_risk": {
+            "mean": 0.784066286195625,
+            "sd": 0.01606381749837378
+          },
+          "regret": {
+            "mean": 0.011196761679248842,
+            "sd": 0.0006543883706448323
+          },
+          "system_risk": {
+            "mean": 0.7952630478748738,
+            "sd": 0.016335172261634747
+          }
+        },
+        "joint_possibility_k2": {
+          "harmful_maneuvers": {
+            "mean": 2567.0,
+            "sd": 32.873494895837695
+          },
+          "maneuvers": {
+            "mean": 18139.333333333332,
+            "sd": 48.12714641678044
+          },
+          "missed_beneficial": {
+            "mean": 593.0,
+            "sd": 17.146428199482248
+          },
+          "oracle_risk": {
+            "mean": 0.784066286195625,
+            "sd": 0.01606381749837378
+          },
+          "regret": {
+            "mean": 0.0136776458994989,
+            "sd": 0.0006329877915039797
+          },
+          "system_risk": {
+            "mean": 0.7977439320951237,
+            "sd": 0.015522306435091256
+          }
+        },
         "logistic": {
           "harmful_maneuvers": {
             "mean": 454.6666666666667,
@@ -3310,6 +3908,58 @@
           "system_risk": {
             "mean": 0.7975789650289467,
             "sd": 0.016991057535692366
+          }
+        },
+        "mlp_crc_and_necessity": {
+          "harmful_maneuvers": {
+            "mean": 101.66666666666667,
+            "sd": 11.469767022723502
+          },
+          "maneuvers": {
+            "mean": 11950.666666666666,
+            "sd": 70.37676384211545
+          },
+          "missed_beneficial": {
+            "mean": 4316.333333333333,
+            "sd": 22.895899681432528
+          },
+          "oracle_risk": {
+            "mean": 0.784066286195625,
+            "sd": 0.01606381749837378
+          },
+          "regret": {
+            "mean": 0.05229586017166902,
+            "sd": 0.0006516914304157954
+          },
+          "system_risk": {
+            "mean": 0.836362146367294,
+            "sd": 0.015854885132909727
+          }
+        },
+        "mlp_crc_and_possibility": {
+          "harmful_maneuvers": {
+            "mean": 260.3333333333333,
+            "sd": 11.785113019775793
+          },
+          "maneuvers": {
+            "mean": 13814.666666666666,
+            "sd": 114.42998829949352
+          },
+          "missed_beneficial": {
+            "mean": 2611.0,
+            "sd": 64.07807737440318
+          },
+          "oracle_risk": {
+            "mean": 0.784066286195625,
+            "sd": 0.01606381749837378
+          },
+          "regret": {
+            "mean": 0.02147412430962777,
+            "sd": 0.0009244730127016646
+          },
+          "system_risk": {
+            "mean": 0.8055404105052526,
+            "sd": 0.015142676246408603
           }
         },
         "mlp_crc_veto": {
@@ -3784,6 +4434,84 @@
             "sd": 0.01098918161584938
           }
         },
+        "joint_necessity": {
+          "harmful_maneuvers": {
+            "mean": 955.3333333333334,
+            "sd": 31.846855766656496
+          },
+          "maneuvers": {
+            "mean": 12115.666666666666,
+            "sd": 53.105764491458196
+          },
+          "missed_beneficial": {
+            "mean": 1856.6666666666667,
+            "sd": 27.145697428669777
+          },
+          "oracle_risk": {
+            "mean": 0.871041076143861,
+            "sd": 0.013065563604053058
+          },
+          "regret": {
+            "mean": 0.051266226223603995,
+            "sd": 0.0038115972453652896
+          },
+          "system_risk": {
+            "mean": 0.9223073023674649,
+            "sd": 0.011542907777890209
+          }
+        },
+        "joint_possibility": {
+          "harmful_maneuvers": {
+            "mean": 3348.6666666666665,
+            "sd": 70.55179342550801
+          },
+          "maneuvers": {
+            "mean": 16042.666666666666,
+            "sd": 62.017918557641245
+          },
+          "missed_beneficial": {
+            "mean": 323.0,
+            "sd": 16.673332000533065
+          },
+          "oracle_risk": {
+            "mean": 0.871041076143861,
+            "sd": 0.013065563604053058
+          },
+          "regret": {
+            "mean": 0.06781007017690333,
+            "sd": 0.0037058363009535504
+          },
+          "system_risk": {
+            "mean": 0.9388511463207642,
+            "sd": 0.009372352815418828
+          }
+        },
+        "joint_possibility_k2": {
+          "harmful_maneuvers": {
+            "mean": 5116.0,
+            "sd": 76.75067860720625
+          },
+          "maneuvers": {
+            "mean": 18024.333333333332,
+            "sd": 68.67475680497327
+          },
+          "missed_beneficial": {
+            "mean": 108.66666666666667,
+            "sd": 3.39934634239519
+          },
+          "oracle_risk": {
+            "mean": 0.871041076143861,
+            "sd": 0.013065563604053058
+          },
+          "regret": {
+            "mean": 0.09725106250679667,
+            "sd": 0.005291814319596864
+          },
+          "system_risk": {
+            "mean": 0.9682921386506576,
+            "sd": 0.008374939620620567
+          }
+        },
         "logistic": {
           "harmful_maneuvers": {
             "mean": 1993.3333333333333,
@@ -3860,6 +4588,58 @@
           "system_risk": {
             "mean": 0.9017163635366736,
             "sd": 0.011318164335616169
+          }
+        },
+        "mlp_crc_and_necessity": {
+          "harmful_maneuvers": {
+            "mean": 752.6666666666666,
+            "sd": 44.9023632142254
+          },
+          "maneuvers": {
+            "mean": 11852.666666666666,
+            "sd": 33.229839334884275
+          },
+          "missed_beneficial": {
+            "mean": 1917.0,
+            "sd": 24.055491403558285
+          },
+          "oracle_risk": {
+            "mean": 0.871041076143861,
+            "sd": 0.013065563604053058
+          },
+          "regret": {
+            "mean": 0.04509440577431212,
+            "sd": 0.0033123723143966533
+          },
+          "system_risk": {
+            "mean": 0.9161354819181731,
+            "sd": 0.012325200618850111
+          }
+        },
+        "mlp_crc_and_possibility": {
+          "harmful_maneuvers": {
+            "mean": 1443.6666666666667,
+            "sd": 56.36981067517928
+          },
+          "maneuvers": {
+            "mean": 13698.0,
+            "sd": 97.01889850264568
+          },
+          "missed_beneficial": {
+            "mean": 762.6666666666666,
+            "sd": 44.22920101270452
+          },
+          "oracle_risk": {
+            "mean": 0.871041076143861,
+            "sd": 0.013065563604053058
+          },
+          "regret": {
+            "mean": 0.02812579322858085,
+            "sd": 0.0027406218716551343
+          },
+          "system_risk": {
+            "mean": 0.8991668693724417,
+            "sd": 0.011496785448756056
           }
         },
         "mlp_crc_veto": {
@@ -4334,6 +5114,84 @@
             "sd": 0.009894720001855078
           }
         },
+        "joint_necessity": {
+          "harmful_maneuvers": {
+            "mean": 591.3333333333334,
+            "sd": 7.039570693980959
+          },
+          "maneuvers": {
+            "mean": 12143.333333333334,
+            "sd": 19.48218559493661
+          },
+          "missed_beneficial": {
+            "mean": 2966.0,
+            "sd": 26.94438717061496
+          },
+          "oracle_risk": {
+            "mean": 0.8277091282021005,
+            "sd": 0.009772322859735401
+          },
+          "regret": {
+            "mean": 0.048850912194776185,
+            "sd": 0.0031642118347708307
+          },
+          "system_risk": {
+            "mean": 0.8765600403968766,
+            "sd": 0.009140261308952152
+          }
+        },
+        "joint_possibility": {
+          "harmful_maneuvers": {
+            "mean": 2385.0,
+            "sd": 34.322004603461025
+          },
+          "maneuvers": {
+            "mean": 16082.666666666666,
+            "sd": 34.26692606905706
+          },
+          "missed_beneficial": {
+            "mean": 820.3333333333334,
+            "sd": 7.1336448530109
+          },
+          "oracle_risk": {
+            "mean": 0.8277091282021005,
+            "sd": 0.009772322859735401
+          },
+          "regret": {
+            "mean": 0.044108221578599206,
+            "sd": 0.0016880064343530888
+          },
+          "system_risk": {
+            "mean": 0.8718173497806996,
+            "sd": 0.010201187829869314
+          }
+        },
+        "joint_possibility_k2": {
+          "harmful_maneuvers": {
+            "mean": 3909.6666666666665,
+            "sd": 70.9475549653091
+          },
+          "maneuvers": {
+            "mean": 18086.0,
+            "sd": 28.472208672083497
+          },
+          "missed_beneficial": {
+            "mean": 341.6666666666667,
+            "sd": 9.177266598624136
+          },
+          "oracle_risk": {
+            "mean": 0.8277091282021005,
+            "sd": 0.009772322859735401
+          },
+          "regret": {
+            "mean": 0.06175654624631891,
+            "sd": 0.00046773975102516627
+          },
+          "system_risk": {
+            "mean": 0.8894656744484193,
+            "sd": 0.010233821323114716
+          }
+        },
         "logistic": {
           "harmful_maneuvers": {
             "mean": 1234.3333333333333,
@@ -4410,6 +5268,58 @@
           "system_risk": {
             "mean": 0.8538148461891342,
             "sd": 0.01031032356867351
+          }
+        },
+        "mlp_crc_and_necessity": {
+          "harmful_maneuvers": {
+            "mean": 445.3333333333333,
+            "sd": 20.49932248202906
+          },
+          "maneuvers": {
+            "mean": 11867.333333333334,
+            "sd": 29.169999809545573
+          },
+          "missed_beneficial": {
+            "mean": 3096.0,
+            "sd": 13.73559851869101
+          },
+          "oracle_risk": {
+            "mean": 0.8277091282021005,
+            "sd": 0.009772322859735401
+          },
+          "regret": {
+            "mean": 0.047146292138495825,
+            "sd": 0.003675882150630457
+          },
+          "system_risk": {
+            "mean": 0.8748554203405963,
+            "sd": 0.011182266018815685
+          }
+        },
+        "mlp_crc_and_possibility": {
+          "harmful_maneuvers": {
+            "mean": 873.6666666666666,
+            "sd": 65.5252283899534
+          },
+          "maneuvers": {
+            "mean": 13716.0,
+            "sd": 106.99844235626361
+          },
+          "missed_beneficial": {
+            "mean": 1675.6666666666667,
+            "sd": 36.53613127971938
+          },
+          "oracle_risk": {
+            "mean": 0.8277091282021005,
+            "sd": 0.009772322859735401
+          },
+          "regret": {
+            "mean": 0.02715898979010023,
+            "sd": 0.001962987527240437
+          },
+          "system_risk": {
+            "mean": 0.8548681179922006,
+            "sd": 0.010330242250013593
           }
         },
         "mlp_crc_veto": {
@@ -4596,6 +5506,30 @@
               "harmful_maneuvers": 1068,
               "missed_beneficial": 1597
             },
+            "joint_possibility": {
+              "system_risk": 0.8150562702015781,
+              "oracle_risk": 0.7914078298104475,
+              "regret": 0.023648440391130565,
+              "maneuvers": 15994,
+              "harmful_maneuvers": 2130,
+              "missed_beneficial": 721
+            },
+            "joint_necessity": {
+              "system_risk": 0.8344911597346553,
+              "oracle_risk": 0.7914078298104475,
+              "regret": 0.043083329924207714,
+              "maneuvers": 12019,
+              "harmful_maneuvers": 445,
+              "missed_beneficial": 3011
+            },
+            "joint_possibility_k2": {
+              "system_risk": 0.8277911995423131,
+              "oracle_risk": 0.7914078298104475,
+              "regret": 0.03638336973186551,
+              "maneuvers": 18044,
+              "harmful_maneuvers": 3721,
+              "missed_beneficial": 262
+            },
             "oracle": {
               "system_risk": 0.7914078298104475,
               "oracle_risk": 0.7914078298104475,
@@ -4667,6 +5601,22 @@
               "maneuvers": 14902,
               "harmful_maneuvers": 1795,
               "missed_beneficial": 1478
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 0.8349495337549018,
+              "oracle_risk": 0.7914078298104475,
+              "regret": 0.043541703944454224,
+              "maneuvers": 11765,
+              "harmful_maneuvers": 311,
+              "missed_beneficial": 3131
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.8084420791715661,
+              "oracle_risk": 0.7914078298104475,
+              "regret": 0.017034249361118525,
+              "maneuvers": 13731,
+              "harmful_maneuvers": 688,
+              "missed_beneficial": 1542
             }
           },
           "models": {
@@ -4904,6 +5854,30 @@
               "harmful_maneuvers": 1073,
               "missed_beneficial": 1671
             },
+            "joint_possibility": {
+              "system_risk": 1.072120480068605,
+              "oracle_risk": 0.9554217491897411,
+              "regret": 0.11669873087886395,
+              "maneuvers": 13099,
+              "harmful_maneuvers": 2187,
+              "missed_beneficial": 787
+            },
+            "joint_necessity": {
+              "system_risk": 1.0729967789689825,
+              "oracle_risk": 0.9554217491897411,
+              "regret": 0.11757502977924139,
+              "maneuvers": 9198,
+              "harmful_maneuvers": 479,
+              "missed_beneficial": 2980
+            },
+            "joint_possibility_k2": {
+              "system_risk": 1.1209404035662212,
+              "oracle_risk": 0.9554217491897411,
+              "regret": 0.16551865437648006,
+              "maneuvers": 15083,
+              "harmful_maneuvers": 3705,
+              "missed_beneficial": 321
+            },
             "oracle": {
               "system_risk": 0.9554217491897411,
               "oracle_risk": 0.9554217491897411,
@@ -4975,6 +5949,22 @@
               "maneuvers": 14814,
               "harmful_maneuvers": 3716,
               "missed_beneficial": 601
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 1.0642208221235823,
+              "oracle_risk": 0.9554217491897411,
+              "regret": 0.10879907293384117,
+              "maneuvers": 8886,
+              "harmful_maneuvers": 322,
+              "missed_beneficial": 3135
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 1.0111129884288417,
+              "oracle_risk": 0.9554217491897411,
+              "regret": 0.055691239239100576,
+              "maneuvers": 10849,
+              "harmful_maneuvers": 724,
+              "missed_beneficial": 1574
             }
           },
           "models": {
@@ -5079,6 +6069,30 @@
               "harmful_maneuvers": 1057,
               "missed_beneficial": 1783
             },
+            "joint_possibility": {
+              "system_risk": 1.5390175330992868,
+              "oracle_risk": 1.282480839342887,
+              "regret": 0.25653669375639976,
+              "maneuvers": 8407,
+              "harmful_maneuvers": 2094,
+              "missed_beneficial": 902
+            },
+            "joint_necessity": {
+              "system_risk": 1.574354067621277,
+              "oracle_risk": 1.282480839342887,
+              "regret": 0.29187322827839,
+              "maneuvers": 4529,
+              "harmful_maneuvers": 435,
+              "missed_beneficial": 3121
+            },
+            "joint_possibility_k2": {
+              "system_risk": 1.671531177953543,
+              "oracle_risk": 1.282480839342887,
+              "regret": 0.38905033861065585,
+              "maneuvers": 10421,
+              "harmful_maneuvers": 3588,
+              "missed_beneficial": 382
+            },
             "oracle": {
               "system_risk": 1.282480839342887,
               "oracle_risk": 1.282480839342887,
@@ -5150,6 +6164,22 @@
               "maneuvers": 14830,
               "harmful_maneuvers": 7629,
               "missed_beneficial": 14
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 1.5642282770443865,
+              "oracle_risk": 1.282480839342887,
+              "regret": 0.28174743770149946,
+              "maneuvers": 4325,
+              "harmful_maneuvers": 314,
+              "missed_beneficial": 3204
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 1.4117789742139228,
+              "oracle_risk": 1.282480839342887,
+              "regret": 0.1292981348710358,
+              "maneuvers": 6662,
+              "harmful_maneuvers": 864,
+              "missed_beneficial": 1417
             }
           },
           "models": {
@@ -5254,6 +6284,30 @@
               "harmful_maneuvers": 1657,
               "missed_beneficial": 980
             },
+            "joint_possibility": {
+              "system_risk": 3.999843039328524,
+              "oracle_risk": 2.028664249095069,
+              "regret": 1.9711787902334548,
+              "maneuvers": 5539,
+              "harmful_maneuvers": 3039,
+              "missed_beneficial": 447
+            },
+            "joint_necessity": {
+              "system_risk": 2.732230304579914,
+              "oracle_risk": 2.028664249095069,
+              "regret": 0.7035660554848451,
+              "maneuvers": 2020,
+              "harmful_maneuvers": 716,
+              "missed_beneficial": 1643
+            },
+            "joint_possibility_k2": {
+              "system_risk": 4.964906696074969,
+              "oracle_risk": 2.028664249095069,
+              "regret": 2.9362424469799002,
+              "maneuvers": 7491,
+              "harmful_maneuvers": 4734,
+              "missed_beneficial": 190
+            },
             "oracle": {
               "system_risk": 2.028664249095069,
               "oracle_risk": 2.028664249095069,
@@ -5325,6 +6379,22 @@
               "maneuvers": 14903,
               "harmful_maneuvers": 11957,
               "missed_beneficial": 1
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 2.4337314010181235,
+              "oracle_risk": 2.028664249095069,
+              "regret": 0.4050671519230544,
+              "maneuvers": 1744,
+              "harmful_maneuvers": 479,
+              "missed_beneficial": 1682
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 2.3972551430177176,
+              "oracle_risk": 2.028664249095069,
+              "regret": 0.36859089392264854,
+              "maneuvers": 3285,
+              "harmful_maneuvers": 1099,
+              "missed_beneficial": 761
             }
           },
           "models": {
@@ -5520,6 +6590,30 @@
               "harmful_maneuvers": 529,
               "missed_beneficial": 2531
             },
+            "joint_possibility": {
+              "system_risk": 0.8071615018319748,
+              "oracle_risk": 0.7950434845050386,
+              "regret": 0.012118017326936181,
+              "maneuvers": 16218,
+              "harmful_maneuvers": 1357,
+              "missed_beneficial": 1282
+            },
+            "joint_necessity": {
+              "system_risk": 0.8428353997172555,
+              "oracle_risk": 0.7950434845050386,
+              "regret": 0.04779191521221693,
+              "maneuvers": 12191,
+              "harmful_maneuvers": 157,
+              "missed_beneficial": 4109
+            },
+            "joint_possibility_k2": {
+              "system_risk": 0.808747725834101,
+              "oracle_risk": 0.7950434845050386,
+              "regret": 0.01370424132906245,
+              "maneuvers": 18091,
+              "harmful_maneuvers": 2532,
+              "missed_beneficial": 584
+            },
             "oracle": {
               "system_risk": 0.7950434845050386,
               "oracle_risk": 0.7950434845050386,
@@ -5591,6 +6685,22 @@
               "maneuvers": 15040,
               "harmful_maneuvers": 1100,
               "missed_beneficial": 2203
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 0.8464292905233436,
+              "oracle_risk": 0.7950434845050386,
+              "regret": 0.051385806018305,
+              "maneuvers": 11920,
+              "harmful_maneuvers": 87,
+              "missed_beneficial": 4310
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.8159822836078863,
+              "oracle_risk": 0.7950434845050386,
+              "regret": 0.020938799102847683,
+              "maneuvers": 13794,
+              "harmful_maneuvers": 252,
+              "missed_beneficial": 2601
             }
           },
           "models": {
@@ -5695,6 +6805,30 @@
               "harmful_maneuvers": 1908,
               "missed_beneficial": 897
             },
+            "joint_possibility": {
+              "system_risk": 0.9423251869746904,
+              "oracle_risk": 0.8753897681528104,
+              "regret": 0.06693541882187992,
+              "maneuvers": 16130,
+              "harmful_maneuvers": 3323,
+              "missed_beneficial": 307
+            },
+            "joint_necessity": {
+              "system_risk": 0.9304620488506907,
+              "oracle_risk": 0.8753897681528104,
+              "regret": 0.05507228069788028,
+              "maneuvers": 12160,
+              "harmful_maneuvers": 938,
+              "missed_beneficial": 1892
+            },
+            "joint_possibility_k2": {
+              "system_risk": 0.9736804649869116,
+              "oracle_risk": 0.8753897681528104,
+              "regret": 0.09829069683410119,
+              "maneuvers": 18120,
+              "harmful_maneuvers": 5116,
+              "missed_beneficial": 110
+            },
             "oracle": {
               "system_risk": 0.8753897681528104,
               "oracle_risk": 0.8753897681528104,
@@ -5766,6 +6900,22 @@
               "maneuvers": 15035,
               "harmful_maneuvers": 2828,
               "missed_beneficial": 907
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 0.9243800435460284,
+              "oracle_risk": 0.8753897681528104,
+              "regret": 0.048990275393217986,
+              "maneuvers": 11897,
+              "harmful_maneuvers": 732,
+              "missed_beneficial": 1949
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.9058142932336966,
+              "oracle_risk": 0.8753897681528104,
+              "regret": 0.03042452508088611,
+              "maneuvers": 13828,
+              "harmful_maneuvers": 1441,
+              "missed_beneficial": 727
             }
           },
           "models": {
@@ -5870,6 +7020,30 @@
               "harmful_maneuvers": 1257,
               "missed_beneficial": 1676
             },
+            "joint_possibility": {
+              "system_risk": 0.8772394279142511,
+              "oracle_risk": 0.8349209474653866,
+              "regret": 0.04231848044886455,
+              "maneuvers": 16050,
+              "harmful_maneuvers": 2398,
+              "missed_beneficial": 818
+            },
+            "joint_necessity": {
+              "system_risk": 0.8793740739542668,
+              "oracle_risk": 0.8349209474653866,
+              "regret": 0.044453126488880224,
+              "maneuvers": 12136,
+              "harmful_maneuvers": 599,
+              "missed_beneficial": 2933
+            },
+            "joint_possibility_k2": {
+              "system_risk": 0.8969238364386702,
+              "oracle_risk": 0.8349209474653866,
+              "regret": 0.062002888973283654,
+              "maneuvers": 18126,
+              "harmful_maneuvers": 4010,
+              "missed_beneficial": 354
+            },
             "oracle": {
               "system_risk": 0.8349209474653866,
               "oracle_risk": 0.8349209474653866,
@@ -5941,6 +7115,22 @@
               "maneuvers": 14887,
               "harmful_maneuvers": 1975,
               "missed_beneficial": 1558
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 0.8783498953563977,
+              "oracle_risk": 0.8349209474653866,
+              "regret": 0.04342894789101115,
+              "maneuvers": 11841,
+              "harmful_maneuvers": 448,
+              "missed_beneficial": 3077
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.860033809992904,
+              "oracle_risk": 0.8349209474653866,
+              "regret": 0.025112862527517432,
+              "maneuvers": 13649,
+              "harmful_maneuvers": 881,
+              "missed_beneficial": 1702
             }
           },
           "models": {
@@ -6076,6 +7266,30 @@
               "harmful_maneuvers": 1046,
               "missed_beneficial": 1610
             },
+            "joint_possibility": {
+              "system_risk": 0.8484134313615227,
+              "oracle_risk": 0.8234807619186192,
+              "regret": 0.02493266944290351,
+              "maneuvers": 16012,
+              "harmful_maneuvers": 2204,
+              "missed_beneficial": 716
+            },
+            "joint_necessity": {
+              "system_risk": 0.8682407476432112,
+              "oracle_risk": 0.8234807619186192,
+              "regret": 0.044759985724592055,
+              "maneuvers": 12012,
+              "harmful_maneuvers": 411,
+              "missed_beneficial": 2923
+            },
+            "joint_possibility_k2": {
+              "system_risk": 0.8606346214989739,
+              "oracle_risk": 0.8234807619186192,
+              "regret": 0.037153859580354665,
+              "maneuvers": 17988,
+              "harmful_maneuvers": 3748,
+              "missed_beneficial": 284
+            },
             "oracle": {
               "system_risk": 0.8234807619186192,
               "oracle_risk": 0.8234807619186192,
@@ -6147,6 +7361,22 @@
               "maneuvers": 14752,
               "harmful_maneuvers": 1788,
               "missed_beneficial": 1560
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 0.8691305248242771,
+              "oracle_risk": 0.8234807619186192,
+              "regret": 0.04564976290565792,
+              "maneuvers": 11803,
+              "harmful_maneuvers": 294,
+              "missed_beneficial": 3015
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.8409913854932898,
+              "oracle_risk": 0.8234807619186192,
+              "regret": 0.017510623574670592,
+              "maneuvers": 13748,
+              "harmful_maneuvers": 712,
+              "missed_beneficial": 1488
             }
           },
           "models": {
@@ -6384,6 +7614,30 @@
               "harmful_maneuvers": 1107,
               "missed_beneficial": 1673
             },
+            "joint_possibility": {
+              "system_risk": 1.0712274608349883,
+              "oracle_risk": 0.9582857934319611,
+              "regret": 0.11294166740302725,
+              "maneuvers": 13212,
+              "harmful_maneuvers": 2201,
+              "missed_beneficial": 802
+            },
+            "joint_necessity": {
+              "system_risk": 1.0767234784827175,
+              "oracle_risk": 0.9582857934319611,
+              "regret": 0.11843768505075647,
+              "maneuvers": 9256,
+              "harmful_maneuvers": 452,
+              "missed_beneficial": 3009
+            },
+            "joint_possibility_k2": {
+              "system_risk": 1.1128612614451314,
+              "oracle_risk": 0.9582857934319611,
+              "regret": 0.15457546801317035,
+              "maneuvers": 15218,
+              "harmful_maneuvers": 3718,
+              "missed_beneficial": 313
+            },
             "oracle": {
               "system_risk": 0.9582857934319611,
               "oracle_risk": 0.9582857934319611,
@@ -6455,6 +7709,22 @@
               "maneuvers": 14843,
               "harmful_maneuvers": 3663,
               "missed_beneficial": 633
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 1.0633696842119735,
+              "oracle_risk": 0.9582857934319611,
+              "regret": 0.10508389078001246,
+              "maneuvers": 9039,
+              "harmful_maneuvers": 330,
+              "missed_beneficial": 3104
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 1.0140647495834572,
+              "oracle_risk": 0.9582857934319611,
+              "regret": 0.055778956151496084,
+              "maneuvers": 11269,
+              "harmful_maneuvers": 858,
+              "missed_beneficial": 1402
             }
           },
           "models": {
@@ -6559,6 +7829,30 @@
               "harmful_maneuvers": 1094,
               "missed_beneficial": 1854
             },
+            "joint_possibility": {
+              "system_risk": 1.5772374224445658,
+              "oracle_risk": 1.2971625407822507,
+              "regret": 0.2800748816623151,
+              "maneuvers": 8492,
+              "harmful_maneuvers": 2110,
+              "missed_beneficial": 924
+            },
+            "joint_necessity": {
+              "system_risk": 1.6078682835811504,
+              "oracle_risk": 1.2971625407822507,
+              "regret": 0.31070574279889973,
+              "maneuvers": 4576,
+              "harmful_maneuvers": 442,
+              "missed_beneficial": 3172
+            },
+            "joint_possibility_k2": {
+              "system_risk": 1.7030375300033724,
+              "oracle_risk": 1.2971625407822507,
+              "regret": 0.40587498922112175,
+              "maneuvers": 10444,
+              "harmful_maneuvers": 3536,
+              "missed_beneficial": 398
+            },
             "oracle": {
               "system_risk": 1.2971625407822507,
               "oracle_risk": 1.2971625407822507,
@@ -6630,6 +7924,22 @@
               "maneuvers": 14724,
               "harmful_maneuvers": 7431,
               "missed_beneficial": 13
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 1.5813485641320932,
+              "oracle_risk": 1.2971625407822507,
+              "regret": 0.28418602334984255,
+              "maneuvers": 4395,
+              "harmful_maneuvers": 327,
+              "missed_beneficial": 3238
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 1.4217275055930618,
+              "oracle_risk": 1.2971625407822507,
+              "regret": 0.12456496481081114,
+              "maneuvers": 6932,
+              "harmful_maneuvers": 962,
+              "missed_beneficial": 1336
             }
           },
           "models": {
@@ -6734,6 +8044,30 @@
               "harmful_maneuvers": 1751,
               "missed_beneficial": 928
             },
+            "joint_possibility": {
+              "system_risk": 4.016860128484133,
+              "oracle_risk": 2.0592955862772984,
+              "regret": 1.9575645422068346,
+              "maneuvers": 5694,
+              "harmful_maneuvers": 3142,
+              "missed_beneficial": 441
+            },
+            "joint_necessity": {
+              "system_risk": 2.833071612076928,
+              "oracle_risk": 2.0592955862772984,
+              "regret": 0.7737760257996298,
+              "maneuvers": 2169,
+              "harmful_maneuvers": 811,
+              "missed_beneficial": 1635
+            },
+            "joint_possibility_k2": {
+              "system_risk": 5.0685988549245415,
+              "oracle_risk": 2.0592955862772984,
+              "regret": 3.009303268647243,
+              "maneuvers": 7645,
+              "harmful_maneuvers": 4812,
+              "missed_beneficial": 160
+            },
             "oracle": {
               "system_risk": 2.0592955862772984,
               "oracle_risk": 2.0592955862772984,
@@ -6805,6 +8139,22 @@
               "maneuvers": 14920,
               "harmful_maneuvers": 11927,
               "missed_beneficial": 0
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 2.6016787816658233,
+              "oracle_risk": 2.0592955862772984,
+              "regret": 0.542383195388525,
+              "maneuvers": 1980,
+              "harmful_maneuvers": 636,
+              "missed_beneficial": 1649
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 2.6202029724832188,
+              "oracle_risk": 2.0592955862772984,
+              "regret": 0.5609073862059204,
+              "maneuvers": 3878,
+              "harmful_maneuvers": 1504,
+              "missed_beneficial": 619
             }
           },
           "models": {
@@ -7000,6 +8350,30 @@
               "harmful_maneuvers": 532,
               "missed_beneficial": 2469
             },
+            "joint_possibility": {
+              "system_risk": 0.8064624906493677,
+              "oracle_risk": 0.7958025291849972,
+              "regret": 0.010659961464370538,
+              "maneuvers": 16244,
+              "harmful_maneuvers": 1336,
+              "missed_beneficial": 1317
+            },
+            "joint_necessity": {
+              "system_risk": 0.8445456382444683,
+              "oracle_risk": 0.7958025291849972,
+              "regret": 0.0487431090594711,
+              "maneuvers": 12278,
+              "harmful_maneuvers": 179,
+              "missed_beneficial": 4126
+            },
+            "joint_possibility_k2": {
+              "system_risk": 0.8086919710343199,
+              "oracle_risk": 0.7958025291849972,
+              "regret": 0.012889441849322725,
+              "maneuvers": 18205,
+              "harmful_maneuvers": 2558,
+              "missed_beneficial": 578
+            },
             "oracle": {
               "system_risk": 0.7958025291849972,
               "oracle_risk": 0.7958025291849972,
@@ -7071,6 +8445,22 @@
               "maneuvers": 14875,
               "harmful_maneuvers": 991,
               "missed_beneficial": 2341
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 0.8486795261442144,
+              "oracle_risk": 0.7958025291849972,
+              "regret": 0.052876996959217215,
+              "maneuvers": 12048,
+              "harmful_maneuvers": 115,
+              "missed_beneficial": 4292
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.8165113370473756,
+              "oracle_risk": 0.7958025291849972,
+              "regret": 0.020708807862378387,
+              "maneuvers": 13964,
+              "harmful_maneuvers": 277,
+              "missed_beneficial": 2538
             }
           },
           "models": {
@@ -7175,6 +8565,30 @@
               "harmful_maneuvers": 2008,
               "missed_beneficial": 848
             },
+            "joint_possibility": {
+              "system_risk": 0.926036681473688,
+              "oracle_risk": 0.8533142355871991,
+              "regret": 0.0727224458864889,
+              "maneuvers": 15992,
+              "harmful_maneuvers": 3445,
+              "missed_beneficial": 346
+            },
+            "joint_necessity": {
+              "system_risk": 0.9059831678274901,
+              "oracle_risk": 0.8533142355871991,
+              "regret": 0.05266893224029101,
+              "maneuvers": 12041,
+              "harmful_maneuvers": 1000,
+              "missed_beneficial": 1852
+            },
+            "joint_possibility_k2": {
+              "system_risk": 0.956463760959974,
+              "oracle_risk": 0.8533142355871991,
+              "regret": 0.10314952537277489,
+              "maneuvers": 17991,
+              "harmful_maneuvers": 5210,
+              "missed_beneficial": 112
+            },
             "oracle": {
               "system_risk": 0.8533142355871991,
               "oracle_risk": 0.8533142355871991,
@@ -7246,6 +8660,22 @@
               "maneuvers": 14615,
               "harmful_maneuvers": 2743,
               "missed_beneficial": 1021
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 0.8987133417773304,
+              "oracle_risk": 0.8533142355871991,
+              "regret": 0.04539910619013132,
+              "maneuvers": 11817,
+              "harmful_maneuvers": 815,
+              "missed_beneficial": 1891
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.8829931406912919,
+              "oracle_risk": 0.8533142355871991,
+              "regret": 0.029678905104092768,
+              "maneuvers": 13671,
+              "harmful_maneuvers": 1514,
+              "missed_beneficial": 736
             }
           },
           "models": {
@@ -7350,6 +8780,30 @@
               "harmful_maneuvers": 1282,
               "missed_beneficial": 1674
             },
+            "joint_possibility": {
+              "system_risk": 0.880684184061204,
+              "oracle_risk": 0.8343130025200634,
+              "regret": 0.046371181541140616,
+              "maneuvers": 16130,
+              "harmful_maneuvers": 2419,
+              "missed_beneficial": 830
+            },
+            "joint_necessity": {
+              "system_risk": 0.8860790236432274,
+              "oracle_risk": 0.8343130025200634,
+              "regret": 0.051766021123164085,
+              "maneuvers": 12124,
+              "harmful_maneuvers": 582,
+              "missed_beneficial": 2999
+            },
+            "joint_possibility_k2": {
+              "system_risk": 0.896478032514497,
+              "oracle_risk": 0.8343130025200634,
+              "regret": 0.06216502999443363,
+              "maneuvers": 18062,
+              "harmful_maneuvers": 3860,
+              "missed_beneficial": 339
+            },
             "oracle": {
               "system_risk": 0.8343130025200634,
               "oracle_risk": 0.8343130025200634,
@@ -7421,6 +8875,22 @@
               "maneuvers": 14797,
               "harmful_maneuvers": 1933,
               "missed_beneficial": 1677
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 0.8864650572143125,
+              "oracle_risk": 0.8343130025200634,
+              "regret": 0.052152054694249106,
+              "maneuvers": 11908,
+              "harmful_maneuvers": 469,
+              "missed_beneficial": 3102
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.8641198643815915,
+              "oracle_risk": 0.8343130025200634,
+              "regret": 0.029806861861528144,
+              "maneuvers": 13867,
+              "harmful_maneuvers": 950,
+              "missed_beneficial": 1624
             }
           },
           "models": {
@@ -7556,6 +9026,30 @@
               "harmful_maneuvers": 1092,
               "missed_beneficial": 1586
             },
+            "joint_possibility": {
+              "system_risk": 0.8279442060762625,
+              "oracle_risk": 0.8027317582782381,
+              "regret": 0.02521244779802445,
+              "maneuvers": 16113,
+              "harmful_maneuvers": 2235,
+              "missed_beneficial": 746
+            },
+            "joint_necessity": {
+              "system_risk": 0.843959598969001,
+              "oracle_risk": 0.8027317582782381,
+              "regret": 0.04122784069076291,
+              "maneuvers": 12149,
+              "harmful_maneuvers": 467,
+              "missed_beneficial": 2942
+            },
+            "joint_possibility_k2": {
+              "system_risk": 0.8374844510464887,
+              "oracle_risk": 0.8027317582782381,
+              "regret": 0.03475269276825066,
+              "maneuvers": 18064,
+              "harmful_maneuvers": 3732,
+              "missed_beneficial": 292
+            },
             "oracle": {
               "system_risk": 0.8027317582782381,
               "oracle_risk": 0.8027317582782381,
@@ -7627,6 +9121,22 @@
               "maneuvers": 14775,
               "harmful_maneuvers": 1735,
               "missed_beneficial": 1584
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 0.8438525989692529,
+              "oracle_risk": 0.8027317582782381,
+              "regret": 0.04112084069101485,
+              "maneuvers": 11826,
+              "harmful_maneuvers": 289,
+              "missed_beneficial": 3087
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.8195062527541881,
+              "oracle_risk": 0.8027317582782381,
+              "regret": 0.01677449447595003,
+              "maneuvers": 13666,
+              "harmful_maneuvers": 638,
+              "missed_beneficial": 1596
             }
           },
           "models": {
@@ -7864,6 +9374,30 @@
               "harmful_maneuvers": 1131,
               "missed_beneficial": 1686
             },
+            "joint_possibility": {
+              "system_risk": 1.0439062767325817,
+              "oracle_risk": 0.9463308259815679,
+              "regret": 0.09757545075101381,
+              "maneuvers": 13104,
+              "harmful_maneuvers": 2221,
+              "missed_beneficial": 794
+            },
+            "joint_necessity": {
+              "system_risk": 1.0504824304295348,
+              "oracle_risk": 0.9463308259815679,
+              "regret": 0.1041516044479669,
+              "maneuvers": 9123,
+              "harmful_maneuvers": 468,
+              "missed_beneficial": 3022
+            },
+            "joint_possibility_k2": {
+              "system_risk": 1.0865338149184856,
+              "oracle_risk": 0.9463308259815679,
+              "regret": 0.14020298893691763,
+              "maneuvers": 15065,
+              "harmful_maneuvers": 3685,
+              "missed_beneficial": 297
+            },
             "oracle": {
               "system_risk": 0.9463308259815679,
               "oracle_risk": 0.9463308259815679,
@@ -7935,6 +9469,22 @@
               "maneuvers": 14799,
               "harmful_maneuvers": 3763,
               "missed_beneficial": 641
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 1.0414086815623635,
+              "oracle_risk": 0.9463308259815679,
+              "regret": 0.09507785558079562,
+              "maneuvers": 8797,
+              "harmful_maneuvers": 297,
+              "missed_beneficial": 3177
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.9983058041488283,
+              "oracle_risk": 0.9463308259815679,
+              "regret": 0.05197497816726038,
+              "maneuvers": 10472,
+              "harmful_maneuvers": 583,
+              "missed_beneficial": 1788
             }
           },
           "models": {
@@ -8039,6 +9589,30 @@
               "harmful_maneuvers": 1088,
               "missed_beneficial": 1788
             },
+            "joint_possibility": {
+              "system_risk": 1.5915704313014682,
+              "oracle_risk": 1.3123038210379496,
+              "regret": 0.2792666102635186,
+              "maneuvers": 8460,
+              "harmful_maneuvers": 2101,
+              "missed_beneficial": 893
+            },
+            "joint_necessity": {
+              "system_risk": 1.6195740876925027,
+              "oracle_risk": 1.3123038210379496,
+              "regret": 0.30727026665455304,
+              "maneuvers": 4668,
+              "harmful_maneuvers": 469,
+              "missed_beneficial": 3053
+            },
+            "joint_possibility_k2": {
+              "system_risk": 1.7397890785121826,
+              "oracle_risk": 1.3123038210379496,
+              "regret": 0.42748525747423294,
+              "maneuvers": 10500,
+              "harmful_maneuvers": 3618,
+              "missed_beneficial": 370
+            },
             "oracle": {
               "system_risk": 1.3123038210379496,
               "oracle_risk": 1.3123038210379496,
@@ -8110,6 +9684,22 @@
               "maneuvers": 14808,
               "harmful_maneuvers": 7569,
               "missed_beneficial": 13
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 1.5855206276630036,
+              "oracle_risk": 1.3123038210379496,
+              "regret": 0.273216806625054,
+              "maneuvers": 4422,
+              "harmful_maneuvers": 315,
+              "missed_beneficial": 3145
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 1.443851901964657,
+              "oracle_risk": 1.3123038210379496,
+              "regret": 0.13154808092670733,
+              "maneuvers": 6615,
+              "harmful_maneuvers": 817,
+              "missed_beneficial": 1454
             }
           },
           "models": {
@@ -8214,6 +9804,30 @@
               "harmful_maneuvers": 1604,
               "missed_beneficial": 950
             },
+            "joint_possibility": {
+              "system_risk": 3.855146120956034,
+              "oracle_risk": 2.0084157735256514,
+              "regret": 1.8467303474303827,
+              "maneuvers": 5465,
+              "harmful_maneuvers": 2984,
+              "missed_beneficial": 473
+            },
+            "joint_necessity": {
+              "system_risk": 2.6748802886020115,
+              "oracle_risk": 2.0084157735256514,
+              "regret": 0.6664645150763602,
+              "maneuvers": 2001,
+              "harmful_maneuvers": 694,
+              "missed_beneficial": 1647
+            },
+            "joint_possibility_k2": {
+              "system_risk": 4.839675575707498,
+              "oracle_risk": 2.0084157735256514,
+              "regret": 2.831259802181847,
+              "maneuvers": 7424,
+              "harmful_maneuvers": 4654,
+              "missed_beneficial": 184
+            },
             "oracle": {
               "system_risk": 2.0084157735256514,
               "oracle_risk": 2.0084157735256514,
@@ -8285,6 +9899,22 @@
               "maneuvers": 14783,
               "harmful_maneuvers": 11830,
               "missed_beneficial": 1
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 2.4209280068048145,
+              "oracle_risk": 2.0084157735256514,
+              "regret": 0.4125122332791631,
+              "maneuvers": 1731,
+              "harmful_maneuvers": 473,
+              "missed_beneficial": 1696
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 2.3727943267235236,
+              "oracle_risk": 2.0084157735256514,
+              "regret": 0.36437855319787227,
+              "maneuvers": 3158,
+              "harmful_maneuvers": 999,
+              "missed_beneficial": 795
             }
           },
           "models": {
@@ -8480,6 +10110,30 @@
               "harmful_maneuvers": 554,
               "missed_beneficial": 2542
             },
+            "joint_possibility": {
+              "system_risk": 0.7721651511432788,
+              "oracle_risk": 0.761352844896839,
+              "regret": 0.010812306246439807,
+              "maneuvers": 16107,
+              "harmful_maneuvers": 1319,
+              "missed_beneficial": 1340
+            },
+            "joint_necessity": {
+              "system_risk": 0.809005538597908,
+              "oracle_risk": 0.761352844896839,
+              "regret": 0.04765269370106906,
+              "maneuvers": 12174,
+              "harmful_maneuvers": 187,
+              "missed_beneficial": 4141
+            },
+            "joint_possibility_k2": {
+              "system_risk": 0.7757920994169505,
+              "oracle_risk": 0.761352844896839,
+              "regret": 0.014439254520111522,
+              "maneuvers": 18122,
+              "harmful_maneuvers": 2611,
+              "missed_beneficial": 617
+            },
             "oracle": {
               "system_risk": 0.761352844896839,
               "oracle_risk": 0.761352844896839,
@@ -8551,6 +10205,22 @@
               "maneuvers": 14805,
               "harmful_maneuvers": 1035,
               "missed_beneficial": 2358
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 0.8139776224343238,
+              "oracle_risk": 0.761352844896839,
+              "regret": 0.052624777537484846,
+              "maneuvers": 11884,
+              "harmful_maneuvers": 103,
+              "missed_beneficial": 4347
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.7841276108604962,
+              "oracle_risk": 0.761352844896839,
+              "regret": 0.02277476596365724,
+              "maneuvers": 13686,
+              "harmful_maneuvers": 252,
+              "missed_beneficial": 2694
             }
           },
           "models": {
@@ -8655,6 +10325,30 @@
               "harmful_maneuvers": 1903,
               "missed_beneficial": 834
             },
+            "joint_possibility": {
+              "system_risk": 0.9481915705139143,
+              "oracle_risk": 0.8844192246915732,
+              "regret": 0.06377234582234115,
+              "maneuvers": 16006,
+              "harmful_maneuvers": 3278,
+              "missed_beneficial": 316
+            },
+            "joint_necessity": {
+              "system_risk": 0.9304766904242139,
+              "oracle_risk": 0.8844192246915732,
+              "regret": 0.04605746573264069,
+              "maneuvers": 12146,
+              "harmful_maneuvers": 928,
+              "missed_beneficial": 1826
+            },
+            "joint_possibility_k2": {
+              "system_risk": 0.9747321900050872,
+              "oracle_risk": 0.8844192246915732,
+              "regret": 0.09031296531351396,
+              "maneuvers": 17962,
+              "harmful_maneuvers": 5022,
+              "missed_beneficial": 104
+            },
             "oracle": {
               "system_risk": 0.8844192246915732,
               "oracle_risk": 0.8844192246915732,
@@ -8726,6 +10420,22 @@
               "maneuvers": 14683,
               "harmful_maneuvers": 2615,
               "missed_beneficial": 976
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 0.9253130604311602,
+              "oracle_risk": 0.8844192246915732,
+              "regret": 0.04089383573958705,
+              "maneuvers": 11844,
+              "harmful_maneuvers": 711,
+              "missed_beneficial": 1911
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.9086931741923369,
+              "oracle_risk": 0.8844192246915732,
+              "regret": 0.02427394950076367,
+              "maneuvers": 13595,
+              "harmful_maneuvers": 1376,
+              "missed_beneficial": 825
             }
           },
           "models": {
@@ -8830,6 +10540,30 @@
               "harmful_maneuvers": 1225,
               "missed_beneficial": 1667
             },
+            "joint_possibility": {
+              "system_risk": 0.8575284373666439,
+              "oracle_risk": 0.8138934346208514,
+              "regret": 0.04363500274579246,
+              "maneuvers": 16068,
+              "harmful_maneuvers": 2338,
+              "missed_beneficial": 813
+            },
+            "joint_necessity": {
+              "system_risk": 0.8642270235931356,
+              "oracle_risk": 0.8138934346208514,
+              "regret": 0.05033358897228424,
+              "maneuvers": 12170,
+              "harmful_maneuvers": 593,
+              "missed_beneficial": 2966
+            },
+            "joint_possibility_k2": {
+              "system_risk": 0.8749951543920909,
+              "oracle_risk": 0.8138934346208514,
+              "regret": 0.06110171977123946,
+              "maneuvers": 18070,
+              "harmful_maneuvers": 3859,
+              "missed_beneficial": 332
+            },
             "oracle": {
               "system_risk": 0.8138934346208514,
               "oracle_risk": 0.8138934346208514,
@@ -8901,6 +10635,22 @@
               "maneuvers": 14753,
               "harmful_maneuvers": 1869,
               "missed_beneficial": 1659
+            },
+            "mlp_crc_and_necessity": {
+              "system_risk": 0.8597513084510786,
+              "oracle_risk": 0.8138934346208514,
+              "regret": 0.045857873830227214,
+              "maneuvers": 11853,
+              "harmful_maneuvers": 419,
+              "missed_beneficial": 3109
+            },
+            "mlp_crc_and_possibility": {
+              "system_risk": 0.8404506796021065,
+              "oracle_risk": 0.8138934346208514,
+              "regret": 0.026557244981255113,
+              "maneuvers": 13632,
+              "harmful_maneuvers": 790,
+              "missed_beneficial": 1701
             }
           },
           "models": {

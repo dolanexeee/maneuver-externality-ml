@@ -28,7 +28,12 @@ analytic externality rule ($-23\%$), and $2.032$ for an oracle that knows the
 latent truth (30,000 alerts per regime, 3 seeds). The CRC harmful-maneuver
 rate is 5.4% in-distribution but 36.7% out of distribution: the guarantee
 does not transfer under shift, and we report that failure rather than hide it.
-All results are simulation only. The decisive next step is measuring $\tau$,
+We also test the joint formulation suggested by Jah's possibilistic
+interval: comparing the externality against the Possibility (upper) end
+instead of point $P_c$ *worsens* OOD-both system risk (3.957 vs 3.198,
++24%), while the Necessity (lower) end --- maneuver only if even the
+evidence floor exceeds the externality --- improves it to 2.747 ($-14\%$)
+at a small in-distribution cost. All results are simulation only. The decisive next step is measuring $\tau$,
 $\langle r^2\rangle$, and $\sum P_c$ from real conjunction data messages (CDMs).
 
 **Keywords:** conjunction assessment; collision avoidance; externality;
@@ -183,7 +188,9 @@ never maneuvering.
 | Never maneuver | 2.589 | 2.586 | 2.607 | 2.622 |
 | Fixed $P_c > 10^{-6}$ | 0.878 | 1.329 | 2.530 | 11.308 |
 | Fixed $P_c > 10^{-4}$ | 1.023 | 1.179 | 1.572 | 4.524 |
-| Analytic externality rule | 0.829 | 1.041 | 1.520 | 3.198 |
+| Analytic externality rule (point $P_c$) | 0.829 | 1.041 | 1.520 | 3.198 |
+| Joint: Possibility $>$ ext (upper end) | 0.830 | 1.062 | 1.569 | 3.957 |
+| Joint: Necessity $>$ ext (lower end) | 0.849 | 1.067 | 1.601 | 2.747 |
 | Logistic regression | 0.819 | 1.016 | 1.460 | 3.366 |
 | MLP classifier | 0.820 | 1.002 | 1.421 | 2.622 |
 | **MLP calibrated + CRC veto** | 0.822 | 1.006 | **1.420** | **2.470 ± 0.116** |
@@ -215,6 +222,27 @@ staleness cannot learn when a maneuver is system-harmful, however accurate
 it is pairwise. This ablation is the empirical counterpart of the analytic
 claim: the externality is not decoration on the decision; in the regimes
 where the danger is largest, it *is* the decision.
+
+**The joint interval test: which end matters.** Following Jah's reply
+that "Possibility and Necessity are the bounds of consistent probability,"
+we re-ran the acceptance test with the externality compared against each
+end of a credal interval $[\mathrm{Necessity}, \mathrm{Possibility}]$
+(observed $\log_{10} P_c$ widened by one observation-noise sd per side,
+$k=1$ fixed a priori; a simulation analogue of his ESPF interval, not his
+filter). The upper-end test, $\mathrm{Possibility} > \mathrm{ext}$, harms:
+it licenses marginal maneuvers exactly where the externality is largest,
+raising OOD-both risk to 3.957 (+24% vs point $P_c$) and the harmful rate
+to 54.9%; widening to $k=2$ worsens it further (4.958). The lower-end
+test, $\mathrm{Necessity} > \mathrm{ext}$, is the earned-clearance form:
+maneuver only if even the evidence floor exceeds the externality. It cuts
+OOD-both risk to 2.747 ($-14\%$ vs point $P_c$, harmful rate 35.9%) at a
+small IID cost (0.849 vs 0.829) from refused beneficial marginal
+maneuvers. Gating the MLP+CRC veto with either end does not beat the veto
+alone beyond noise OOD-both (Possibility gate $2.463 \pm 0.111$, Necessity
+gate $2.485 \pm 0.082$, veto alone $2.470 \pm 0.116$), though the
+Necessity gate cuts the OOD harmful rate from 36.7% to 29.1%. The interval
+does not double-count ignorance; it relocates the decision to the correct
+end of it.
 
 **The veto helps most where the externality is strongest.** Under
 externality $\times2$ sensitivity, the CRC veto is the best policy measured
@@ -348,7 +376,7 @@ https://www.preprints.org/manuscript/202612.0590 (not peer-reviewed).
 [7] Maneuver Externality ML — code, results, and model card.
 https://github.com/dolanexeee/maneuver-externality-ml (MIT). Reproduce with
 `python3 run_experiment.py` (3 seeds, $\approx$4 min, one CPU core);
-10 tests via `python3 tests/test_core.py`.
+11 tests via `python3 tests/test_core.py`.
 
 *Reproducibility note.* All numbers in this paper are taken from
 `RESULTS.md` / `results/results.json` in the repository and from the analytic

@@ -16,7 +16,8 @@ import argparse, json, time
 from pathlib import Path
 import numpy as np
 
-from src.data import generate, analytic_ext_estimate, FEATURES
+from src.data import (generate, analytic_ext_estimate, possibilistic_interval,
+                      FEATURES)
 from src.models import LogisticRegressionGD, MLP, HistGBM
 from src.calibration import PlattScaler, TemperatureScaler
 from src.metrics import (auc, logloss, brier, ece, policy_metrics,
@@ -100,6 +101,17 @@ def run_seed(seed: int, n_train: int, n_test: int) -> dict:
             "fixed_1e-6": pc_obs > 1e-6,
             "fixed_1e-4": pc_obs > 1e-4,
             "analytic_ext": pc_obs > analytic_ext_estimate(X),
+            # Joint Jah formulation: compare externality against the ends
+            # of the possibilistic interval [Necessity, Possibility]
+            # instead of point Pc. Upper end = maneuver if collision is
+            # not ruled out above ext; lower end = maneuver only if even
+            # Necessity exceeds ext (earned clearance). k=1 fixed a priori.
+            "joint_possibility": possibilistic_interval(X, 1.0)[1]
+                                 > analytic_ext_estimate(X),
+            "joint_necessity": possibilistic_interval(X, 1.0)[0]
+                               > analytic_ext_estimate(X),
+            "joint_possibility_k2": possibilistic_interval(X, 2.0)[1]
+                                    > analytic_ext_estimate(X),
             "oracle": test["net"] > 0,
             "mlp_reg": pred_net > 0,
             # CRC veto: maneuver only above the risk-controlled threshold;
@@ -108,6 +120,11 @@ def run_seed(seed: int, n_train: int, n_test: int) -> dict:
         }
         for name, p in probs.items():
             decisions[name] = p > 0.5
+        # Joint ML + interval: CRC veto AND interval acceptance test.
+        decisions["mlp_crc_and_necessity"] = (
+            decisions["mlp_crc_veto"] & decisions["joint_necessity"])
+        decisions["mlp_crc_and_possibility"] = (
+            decisions["mlp_crc_veto"] & decisions["joint_possibility"])
 
         reg_out = {"label_rate": float(y.mean()), "policies": {},
                    "models": {},
