@@ -220,6 +220,13 @@ Read this before quoting any number from this repo.
   in one measured study. ML for conjunction assessment, RL debris avoidance, and maneuver
   decision support all exist as prior art. **No "first ever" claim is made** — a deeper
   literature/patent audit would be needed for one.
+- **Related work:** Jah's possibilistic collision-risk assessment argues a low Pc is
+  not by itself evidence of safety — clearance must be earned by the evidence
+  ([*Collision Clearance Must Be Earned*](https://www.preprints.org/manuscript/202612.0590),
+  Preprints.org 2026, not peer-reviewed). That critique asks whether pairwise Pc
+  deserves trust; this project asks whether acting on it helps the shell or exports
+  risk to a third party during τ. The two stack: earned clearance **and** positive
+  net system benefit before maneuvering.
 - **Single-alert decisions.** No multi-alert coupling, no maneuver execution error, no
   operator game theory. The veto is unilateral, not a coordination protocol. Fuel cost is
   a Pc-equivalent proxy, not a propellant/lifetime model.

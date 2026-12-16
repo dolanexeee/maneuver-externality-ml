@@ -56,6 +56,21 @@ risk inside that window counts as externality. In a sparse shell it is
 negligible. In a crowded shell with slow data sharing, it can exceed the risk
 the maneuver removes.
 
+A complementary critique of the same threshold rule comes from the evidence
+side. Jah argues that a low $P_c$ is not by itself evidence of safety: it can
+be produced by a covariance that is too small, mis-centred, or so inflated
+that the probability dilutes, so collision clearance must be *earned* by the
+evidence rather than read off a threshold [6]. His possibilistic assessment
+(ESPF within TEAG) reports a credal interval for the collision event and, in
+simulation, cleared no true collision where the operational $P_c$ rule
+cleared most of them. The two critiques stack rather than compete: Jah's
+asks whether the pairwise $P_c$ deserves trust at all; ours asks, even when
+it does, whether acting on it helps the shell or merely exports risk to a
+third party during $\tau$. A decision rule that took both seriously would
+require earned clearance *and* positive net system benefit before
+maneuvering — and would treat abstention as a warranted outcome, not a
+failure to decide.
+
 This paper makes two linked contributions. First, an analytic model that
 turns the externality into an acceptance test, $P_{c0} > \mathrm{ext}(N,\tau)$,
 and quantifies when the marginal maneuver at today's operator threshold is
@@ -325,7 +340,12 @@ satellites: the creation of a debris belt. *Journal of Geophysical Research*,
 [5] S. Alfano. Relating position uncertainty to maximum conjunction
 probability. *Journal of the Astronautical Sciences*, 53(2):193–205, 2005.
 
-[6] Maneuver Externality ML — code, results, and model card.
+[6] M. K. Jah. Collision Clearance Must Be Earned: Evaluating the
+Usefulness of a Possibilistic Anthropogenic SpaceObject Collision Risk
+Assessment. *Preprints.org*, 2026.
+https://www.preprints.org/manuscript/202612.0590 (not peer-reviewed).
+
+[7] Maneuver Externality ML — code, results, and model card.
 https://github.com/dolanexeee/maneuver-externality-ml (MIT). Reproduce with
 `python3 run_experiment.py` (3 seeds, $\approx$4 min, one CPU core);
 10 tests via `python3 tests/test_core.py`.
