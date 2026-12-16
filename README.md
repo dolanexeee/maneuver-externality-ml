@@ -17,7 +17,7 @@ Every model is implemented **from scratch in NumPy**. No sklearn. No PyTorch. No
 [![Simulation](https://img.shields.io/badge/data-simulation%20only-f5c451?style=flat-square)](#-honest-limits)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)](LICENSE)
 
-[**📊 Results**](RESULTS.md) · [**🧾 Model card**](MODEL_CARD.md) · [**▶ Quickstart**](#-quickstart) · [**⚠ Honest limits**](#-honest-limits) · [**🇮🇶 ملخص عربي**](#-ملخص-عربي)
+[**📄 Paper**](paper/paper.md) · [**📊 Results**](RESULTS.md) · [**🧾 Model card**](MODEL_CARD.md) · [**▶ Quickstart**](#-quickstart) · [**⚠ Honest limits**](#-honest-limits) · [**🇮🇶 ملخص عربي**](#-ملخص-عربي)
 
 </div>
 
@@ -192,6 +192,10 @@ maneuver-externality-ml/
 │   ├── calibration.py   # Platt + temperature scaling, from scratch
 │   └── metrics.py       # AUC / log-loss / Brier / ECE · system-risk & regret ·
 │                        # split + Mondrian conformal · CRC threshold · OOD slices
+├── paper/
+│   ├── paper.md         # short paper (5 pp.): externality model + ML policy
+│   ├── build_pdf.py     # markdown -> PDF (pip install reportlab)
+│   └── README.md        # paper summary + build instructions
 ├── tests/test_core.py   # 10 tests
 ├── run_experiment.py    # the full protocol, end to end
 ├── RESULTS.md           # every measured table
